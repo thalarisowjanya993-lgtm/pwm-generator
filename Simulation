@@ -1,0 +1,7 @@
+| Test | `duty_cycle` | Expected result     |
+| ---- | -----------: | ------------------- |
+| 0%   |            0 | PWM always LOW      |
+| 25%  |           64 | HIGH ~25% of period |
+| 50%  |          128 | HIGH ~50% of period |
+| 75%  |          192 | HIGH ~75% of period |
+| 100% |          255 | PWM always HIGH     |
